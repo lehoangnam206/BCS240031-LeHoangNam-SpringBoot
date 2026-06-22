@@ -1,5 +1,7 @@
 # BCS240031-LeHoangNam-SpringBoot
 
+## video thuyết trình: https://drive.google.com/drive/folders/1Q-BTErtTyUgunp5UR-b1qZtofkG0dSqK?usp=drive_link
+
 ## Giới thiệu bài làm
 
 Đây là bài thực hành Java Spring Boot với chủ đề **Quản lý sinh viên cơ bản**.
