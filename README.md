@@ -36,3 +36,21 @@ src/main/resources
 └── templates
     └── student
         └── info.html
+
+
+
+## Giải thích luồng hoạt động
+
+Khi người dùng nhập URL trên trình duyệt, request sẽ được gửi đến ứng dụng Spring Boot đang chạy ở port `8080`.
+
+Spring Boot sẽ tiếp nhận request, tìm controller phù hợp với đường dẫn, gọi method xử lý tương ứng, sau đó trả kết quả về trình duyệt.
+
+Luồng xử lý tổng quát:
+```text
+Browser
+-> Gửi request đến localhost:8080
+-> Spring Boot nhận request
+-> Controller xử lý request
+-> Trả dữ liệu dạng text hoặc View HTML
+-> Browser hiển thị kết quả
+
